@@ -9,7 +9,7 @@ info:
     
     Base URL: http://localhost:8080
     
-    ## Authentication
+    ## Authentication -- by sonia 
     Most endpoints require JWT authentication via the Authorization header:
     ```
     Authorization: Bearer <token>
